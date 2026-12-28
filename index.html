@@ -11,14 +11,14 @@ html,body{ margin:0; height:100%; overflow:hidden; background:#05060f; color:#ff
   font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;
   -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent;
   overscroll-behavior:none; }
-#bg{ position:fixed; inset:0; background:#05060f url("https://gcore.jsdelivr.net/gh/2320788341/fireworks@main/bg.jpg") center bottom / cover no-repeat; }
+#bg{ position:fixed; inset:0; background:#05060f url("https://gcore.jsdelivr.net/gh/bing3496/fireworks@main/bg.jpg") center bottom / cover no-repeat; }
 #bg::after{ content:""; position:absolute; inset:0;
   background:linear-gradient(180deg, rgba(3,4,10,.30) 0%, rgba(3,4,10,0) 26%, rgba(3,4,10,0) 72%, rgba(3,4,10,.25) 100%); }
 #fx{ position:fixed; inset:0; width:100%; height:100%; display:block; touch-action:none; }
 
 /* 手机竖屏：城市夜景缩到底部一条，上面留给夜空 */
 @media (orientation: portrait){
-  #bg{ background-image: radial-gradient(ellipse at 50% 26%, rgba(36,42,86,.5), rgba(5,6,15,0) 70%), url("https://gcore.jsdelivr.net/gh/2320788341/fireworks@main/bg.jpg");
+  #bg{ background-image: radial-gradient(ellipse at 50% 26%, rgba(36,42,86,.5), rgba(5,6,15,0) 70%), url("https://gcore.jsdelivr.net/gh/bing3496/fireworks@main/bg.jpg");
        background-size: 100% 100%, 100% auto;
        background-position: center, center bottom; }
 }
@@ -195,7 +195,7 @@ textarea::placeholder{ color:#6a7085; }
   <button id="musicBtn" class="on" title="背景音乐">音乐 · 开</button>
   <button id="pickBtn" title="搜索歌曲">&#128269; 选歌</button>
 </div>
-<audio id="bgm" src="https://gcore.jsdelivr.net/gh/2320788341/fireworks@main/bgm.ogg" loop preload="auto"></audio>
+<audio id="bgm" src="https://gcore.jsdelivr.net/gh/bing3496/fireworks@main/bgm.ogg" loop preload="auto"></audio>
 <input type="file" id="bgFile" accept="image/*" hidden>
 <input type="color" id="colorPicker" hidden value="#ff7a5a">
 
@@ -1155,7 +1155,7 @@ function selectSong(it) {
 function useDefaultMusic() {
   ensureAudio();
   if (ac && ac.state === 'suspended') { try { ac.resume(); } catch (e) {} }
-  bgm.src = 'https://gcore.jsdelivr.net/gh/2320788341/fireworks@main/bgm.ogg';
+  bgm.src = 'https://gcore.jsdelivr.net/gh/bing3496/fireworks@main/bgm.ogg';
   bgm.loop = true;
   currentSongName = null;
   setBgmOnUI();
